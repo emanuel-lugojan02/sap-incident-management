@@ -1,0 +1,7 @@
+code,criticality,name,descr
+N,3,new,new
+A,2,assigned,assigned
+I,2,in_process,in_process
+H,3,on_hold,on_hold
+R,2,resolved,resolved
+C,4,closed,closed

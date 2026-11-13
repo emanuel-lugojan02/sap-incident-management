@@ -1,0 +1,4 @@
+ID,firstName,lastName,email,phone,creditCardNo,createdAt,createdBy,modifiedAt,modifiedBy
+1004155,Daniel,Watts,daniel.watts@demo.com,+39-555-123,4111111111111111,2024-01-15T09:00:00Z,alice,2024-01-15T09:00:00Z,alice
+1004161,Stormy,Weathers,stormy.weathers@demo.com,+49-020-022,5555555555554444,2024-01-16T10:30:00Z,alice,2024-01-16T10:30:00Z,alice
+1004100,Sunny,Sunshine,sunny.sunshine@demo.com,+49-555-789,4012888888881881,2024-01-17T14:15:00Z,alice,2024-01-17T14:15:00Z,alice
