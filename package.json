@@ -26,21 +26,7 @@
 	"cds":{
 		"requires": {
 			"[development]": {
-				"auth": {
-					"kind": "mocked",
-					"users": {
-						"incident.support@tester.sap.com": {
-							"password": "initial",
-							"roles": ["support"]
-						},
-						"alice": {
-							"roles": ["support"]
-						},
-						"bob": {
-							"roles": ["support"]
-						}
-					}
-				}
+				"auth": { "impl": "srv/dev-auth.js" }
 			}
 		}
 	}
