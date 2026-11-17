@@ -1,33 +1,57 @@
 {
-	"name": "incident-management",
-	"version": "1.0.0",
-	"type": "commonjs",
-	"dependencies": {
-		"@sap/cds": "^10"
-	},
-	"devDependencies": {
-		"@cap-js/sqlite": "^3",
-		"cds-plugin-ui5": "^0.17.0",
-		"@sap/dev-cap-tools": "^1.31.0"
-	},
-	"scripts": {
-		"start": "cds-serve",
-		"watch-incidents": "cds watch --open ns.incidents/index.html?sap-ui-xx-viewCache=false --livereload false"
-	},
-	"private": true,
-	"workspaces": [
-		"app/*"
-	],
-	"sapux": [
-		"app/incidents",
-		"app/incidents",
-		"app/incidents"
-	],
-	"cds":{
-		"requires": {
-			"[development]": {
-				"auth": { "impl": "srv/dev-auth.js" }
-			}
-		}
-	}
+  "name": "incident-management",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "dependencies": {
+    "@sap-cloud-sdk/connectivity": "^3.26.4",
+    "@sap-cloud-sdk/http-client": "^3.26.4",
+    "@sap-cloud-sdk/resilience": "^3.26.4",
+    "@sap-cloud-sdk/util": "^3.26.4",
+    "@sap/cds": "^10"
+  },
+  "devDependencies": {
+    "@cap-js/cds-test": "^1.0.2",
+    "@cap-js/sqlite": "^3",
+    "@sap/dev-cap-tools": "^1.31.0",
+    "cds-plugin-ui5": "^0.17.0"
+  },
+  "scripts": {
+    "test": "CDS_PLUGIN_UI5_ACTIVE=false node --test --test-timeout=30000 test/test.cjs",
+    "start": "cds-serve",
+    "watch-incidents": "cds watch --open ns.incidents/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/incidents",
+    "app/incidents",
+    "app/incidents"
+  ],
+  "cds": {
+    "requires": {
+      "[development]": {
+        "auth": {
+          "kind": "mocked",
+          "users": {
+            "alice": {
+              "roles": [
+                "support"
+              ]
+            },
+            "bob": {
+              "roles": [
+                "admin"
+              ]
+            }
+          }
+        }
+      },
+      "API_BUSINESS_PARTNER": {
+        "kind": "odata-v2",
+        "model": "srv/external/API_BUSINESS_PARTNER"
+      }
+    }
+  }
 }

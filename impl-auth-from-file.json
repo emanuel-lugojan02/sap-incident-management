@@ -1,0 +1,11 @@
+{
+    "cds": {
+        "requires": {
+            "[development]": {
+                "auth": {
+                    "impl": "srv/dev-auth.js"
+                }
+            }
+        }
+    }
+}
