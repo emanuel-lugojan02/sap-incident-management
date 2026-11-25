@@ -1,0 +1,8 @@
+Retrieving logs for app incident-management-db-deployer in org 4a0bf55ftrial / space dev as emanuel.lugojan.work@proton.me...
+
+   2026-11-25T10:56:09.48+0000 [CELL/0] OUT Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance 818b44ab-1394-4f58-7da4-247c
+   2026-11-25T10:56:09.48+0000 [CELL/0] OUT Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance 818b44ab-1394-4f58-7da4-247c
+   2026-11-25T10:56:09.48+0000 [API/14] OUT Process has crashed with type: "web"
+   2026-11-25T10:56:09.50+0000 [API/14] OUT App instance exited with guid 7f57bd5b-3097-422c-98e1-396092100a16 payload: {"instance" => "818b44ab-1394-4f58-7da4-247c", "index" => 0, "cell_id" => "c839c7b1-088e-41af-b9b7-66256aacd457", "reason" => "CRASHED", "exit_description" => "Codependent step exited", "crash_count" => 3, "crash_timestamp" => 1795604169478243620, "version" => "1158a5f2-8036-4036-8cfd-c0cd15b33cde"}
+   2026-11-25T10:56:09.60+0000 [PROXY/0] OUT Exit status 137
+   2026-11-25T10:56:10.42+0000 [CELL/0] OUT Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance 818b44ab-1394-4f58-7da4-247c
